@@ -6,4 +6,6 @@ Welcome to the ai111b wiki!
 
 [homework4](homework4.md)
 
+[期中](mid_term.md)
+
 [mediapipe_Graph](mediapipe_graph.md)
