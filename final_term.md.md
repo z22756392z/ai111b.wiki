@@ -1,4 +1,4 @@
-**Seam Carving實作和邊緣偵測皆為[[computational-thinking/seam_carving.jl at 68e5631f5658d779482aa546f8d324ad2b426b27 · mitmath/computational-thinking · GitHub](https://github.com/mitmath/computational-thinking/blob/68e5631f5658d779482aa546f8d324ad2b426b27/lecture_notebooks/seam_carving.jl)](https://github.com/mitmath/computational-thinking/blob/68e5631f5658d779482aa546f8d324ad2b426b27/lecture_notebooks/seam_carving.jl)上的及chatgpt提供的**
+**Seam Carving實作和邊緣偵測皆為[computational-thinking/seam_carving.jl at 68e5631f5658d779482aa546f8d324ad2b426b27 · mitmath/computational-thinking · GitHub](https://github.com/mitmath/computational-thinking/blob/68e5631f5658d779482aa546f8d324ad2b426b27/lecture_notebooks/seam_carving.jl)](https://github.com/mitmath/computational-thinking/blob/68e5631f5658d779482aa546f8d324ad2b426b27/lecture_notebooks/seam_carving.jl)上的及chatgpt提供的**
 
 
 
