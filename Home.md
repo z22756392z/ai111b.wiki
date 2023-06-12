@@ -9,3 +9,5 @@ Welcome to the ai111b wiki!
 [期中](mid_term.md)
 
 [mediapipe_Graph](mediapipe_graph.md)
+
+[期末](final_term.md)
