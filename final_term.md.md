@@ -33,11 +33,6 @@
 程式碼:[2Dworld/SeamCarving.cpp at master · z22756392z/2Dworld · GitHub](https://github.com/z22756392z/2Dworld/blob/master/2Dworld/test/SeamCarving.cpp)
 
 
-
-本專案主要目的為實作Seam Carving 及 理解背後的原理。
-
-
-
 成果:
 
 ![2Dworld/edge_detection_x.png at master · z22756392z/2Dworld · GitHub](https://github.com/z22756392z/2Dworld/blob/master/Image/edge_detection_x.png?raw=True)
